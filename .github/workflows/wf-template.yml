@@ -267,6 +267,7 @@ jobs:
           body_path: RELEASE-NOTES.md
           token: ${{ secrets.GITHUB_TOKEN }}
           files: release-artifacts/**
+          make_latest: true
       
       - name: Create Release standard
         uses: softprops/action-gh-release@v3
@@ -276,6 +277,7 @@ jobs:
           name: ${{ steps.get_tag.outputs.release_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
           files: release-artifacts/**
+          make_latest: true
       
       - name: Create Release without artifacts
         uses: softprops/action-gh-release@v3
@@ -284,4 +286,5 @@ jobs:
           tag_name: ${{ steps.get_tag.outputs.latest_tag }}
           name: ${{ steps.get_tag.outputs.release_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
+          make_latest: true
           # Non carica nessun file
