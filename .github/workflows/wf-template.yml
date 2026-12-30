@@ -204,6 +204,7 @@ jobs:
             **/target/*.war
             **/target/*.ear
             **/target/*.jar
+            !**/target/checkout/**
             !**/target/*-sources.jar
             !**/target/*-javadoc.jar
             !**/target/*-tests.jar
